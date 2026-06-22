@@ -28,6 +28,7 @@ classroom-reservation-system
 │
 ├── classroom_reservation_system.c
 ├── README.md
+├── Report.pdf
 └── screenshots
     ├── home-menu.png
     ├── faculty-selection.png
