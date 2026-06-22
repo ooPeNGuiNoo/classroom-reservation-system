@@ -93,5 +93,5 @@ Through this project, I gained experience in:
 
 **Lim Jian Jun**
 
-Diploma in Computer Science  
+Diploma in Information and Computing
 Multimedia University (MMU)
